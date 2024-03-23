@@ -1,7 +1,12 @@
-# System variables
+## Set at startup
 - _APP_PUBLICATION_ID
 - _APP_ENVIRONMENT_ID
 - _APP_INSTANCE_ID
 - _APP_ID
 - _TENANT_ID
 - _APP_VERSION
+
+## Set at login
+- _USER_NAME
+- _USER_FIRST_NAME
+- _USER_LAST_NAME
