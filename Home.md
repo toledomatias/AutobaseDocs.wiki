@@ -12,8 +12,3 @@ Los tipos de datos que maneja Autobase son:
 - Time: para tipo TIME
 - Boolean: para tipo INT (puede cambiarse a TINYINT)
 - Autonum: para tipo INT con AUTO_INCREMENT en True.
-
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
