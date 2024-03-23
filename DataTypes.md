@@ -7,6 +7,3 @@
 - Time: para tipo TIME
 - Boolean: para tipo INT (puede cambiarse a TINYINT)
 - Autonum: para tipo INT con AUTO_INCREMENT en True.
-
-
-  git config --global user.name "Your Name"
